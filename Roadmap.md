@@ -12,3 +12,4 @@ Medium-term:
 
 Long-term:
 * Add a catalogue of books to search from (in addition to a user being able to add their own)
+* Change the name of the project
