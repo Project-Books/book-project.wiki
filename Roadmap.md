@@ -1,6 +1,7 @@
 Short-term:
 * Change H2 to MySQL
 * Add Spring Security and a Vaadin login page
+* Export data to JSON
 * Add continuous integration (Jenkins or Travis CI?)
 * Deploy the project (to Heroku?)
 
