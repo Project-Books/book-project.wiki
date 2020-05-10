@@ -1,6 +1,7 @@
 Short-term:
 * Change H2 to MySQL
 * Add Spring Security and a Vaadin login page
+* Add continuous integration
 * Deploy the project to Heroku
 
 Medium-term:
