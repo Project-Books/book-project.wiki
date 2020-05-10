@@ -12,5 +12,5 @@ Medium-term:
 
 Long-term:
 * Add a catalogue of books to search from (in addition to a user being able to add their own)
-  * Not using an API but a custom-built, open source API
+  * Not using an third-party API but a custom-built, open source API
 * Change the name of the project
