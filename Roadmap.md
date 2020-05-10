@@ -5,6 +5,7 @@ Short-term:
 * Deploy the project (to Heroku?)
 
 Medium-term:
+* Let users share a shelf with someone else through a URL
 * Add reading challenge (number of books to read before the end of the year)
   *  Show how many books ahead or behind schedule someone is
 
