@@ -1,6 +1,6 @@
 The underlying principles are as follows:
 
-- Simple but feature-rich. Goodreads has a lot of customisation, but it is at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over new features.
+- Simple but feature-rich. Goodreads has a lot of customisation, but it sometimes comes at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over new features.
 
   - An example is having the predefined shelves ('to read', 'currently reading' and 'read'). While some users may prefer to not have these shelves, for now they are mandatory. In the future, however, it may be better to give users the choice of having these predefined shelves when they open the app for the first time after making an account and letting them delete it later if necessary.
 
