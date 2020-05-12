@@ -12,4 +12,6 @@ The underlying principles are as follows:
 
 - Quick (Cf. Goodreads)
 
-- User privacy at the forefront of the design (no ads or Google analytics, for example)
+- User privacy at the forefront of the design
+   - No ads
+   - Allow a user to sign up using a username only (no email)
