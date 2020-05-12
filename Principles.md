@@ -6,4 +6,8 @@ The underlying principles are as follows:
 
   - This approach can be thought of as being opinionated in what the user needs but allowing the user to customise things to their liking (where having the option to do so would not be overwhelming for the user)
 
-  - This approach extends beyond the UI/UX and to the code and documentation, too.
+  - This approach extends beyond the UI/UX to include the code and documentation
+
+- Clean, modern UI that looks good (Cf. Goodreads and LibraryThing)
+
+- Quick (Cf. Goodreads and LibraryThing)
