@@ -10,4 +10,4 @@ The underlying principles are as follows:
 
 - Clean, modern UI that looks good (Cf. Goodreads and LibraryThing)
 
-- Quick (Cf. Goodreads and LibraryThing)
+- Quick (Cf. Goodreads)
