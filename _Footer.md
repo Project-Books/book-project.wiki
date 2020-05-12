@@ -1,1 +1,0 @@
-![Book project footer](https://github.com/knjk04/book-project/blob/master/media/book-project-wiki-footer.png)
