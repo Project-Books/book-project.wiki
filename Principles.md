@@ -11,3 +11,5 @@ The underlying principles are as follows:
 - Clean, modern UI that looks good (Cf. Goodreads and LibraryThing)
 
 - Quick (Cf. Goodreads)
+
+- User privacy at the forefront of the design (no ads or Google analytics, for example)
