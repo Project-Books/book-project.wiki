@@ -1,3 +1,5 @@
+This roadmap highlights the broad overview of the project's direction, as opposed to specific features (excluding some notable, major features).
+
 Short-term:
 * Change H2 to MySQL
 * Add Spring Security and a Vaadin login page
