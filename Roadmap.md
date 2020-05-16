@@ -16,3 +16,6 @@ Long-term:
   * Not using an third-party API but a custom-built, open source API
 * Change the name of the project
 * Switch from Vaadin to something else (e.g. Angular) for greater flexibility if Vaadin becomes cumbersome to tailor
+
+At any point:
+* If there is sufficient demand, a Gitter group community could be made to support this repository
