@@ -4,8 +4,8 @@ Short-term:
 * Change H2 to MySQL
 * Add Spring Security and a Vaadin login page
 * Export data to JSON
-* Add continuous integration (Jenkins or Travis CI?)
-* Deploy the project (to Heroku?)
+* Add continuous integration with Travis CI
+* Deploy the project (e.g. to Heroku)
 
 Medium-term:
 * Let users share a shelf with someone else through a URL
@@ -15,7 +15,7 @@ Medium-term:
 
 Long-term:
 * Add a catalogue of books to search from (in addition to a user being able to add their own)
-  * Not using an third-party API but a custom-built, open source API
+  * Not using a third-party API but a custom-built, open-source API
 * Change the name of the project
 * Switch from Vaadin to something else (e.g. Angular) for greater flexibility if Vaadin becomes cumbersome to tailor
 
