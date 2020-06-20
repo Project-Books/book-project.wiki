@@ -16,7 +16,7 @@ Medium-term:
 Long-term:
 * Add a catalogue of books to search from (in addition to a user being able to add their own)
   * Not using a third-party API but a custom-built, open-source API
-* Change the name of the project
+* Change the name of the project to something catchier
 * Switch from Vaadin to something else (e.g. Angular) for greater flexibility if Vaadin becomes cumbersome to tailor
 
 At any point:
