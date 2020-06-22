@@ -2,7 +2,7 @@ This roadmap highlights the broad overview of the project's direction, as oppose
 
 Short-term:
 * Change H2 to MySQL
-* Add Spring Security and a Vaadin login page
+* User registration for accounts
 * Export data to JSON
 * Add continuous integration with Travis CI
 * Deploy the project (e.g. to Heroku)
