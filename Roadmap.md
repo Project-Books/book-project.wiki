@@ -9,9 +9,9 @@ Short-term:
 
 Medium-term:
 - [ ] Let users share a shelf with someone else through a URL
-- [ ] Show how many books a user has read in a year
-- [ ] Add reading challenge (number of books to read before the end of the year)
-- [ ] Show how many books ahead or behind schedule someone is
+- [ ] Add reading goal (number of books or pages to read before the end of the year)
+  - [ ] Show how many books a user has read in a year
+  - [ ] Show how many books ahead or behind schedule someone is
 
 Long-term:
 - [ ] Add a catalogue of books to search from (in addition to a user being able to add their own)
