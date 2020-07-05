@@ -5,13 +5,13 @@ Short-term:
 - [ ] User registration for accounts
 - [ ] Export data to JSON
 - [X] Add continuous integration with Travis CI
+- [ ] Add reading goal (number of books or pages to read before the end of the year)
+  - [ ] Show how many books a user has read in a year
+  - [ ] Show how many books ahead or behind schedule someone is
 - [ ] Deploy the project (e.g. to Heroku)
 
 Medium-term:
 - [ ] Let users share a shelf with someone else through a URL
-- [ ] Add reading goal (number of books or pages to read before the end of the year)
-  - [ ] Show how many books a user has read in a year
-  - [ ] Show how many books ahead or behind schedule someone is
 
 Long-term:
 - [ ] Add a catalogue of books to search from (in addition to a user being able to add their own)
