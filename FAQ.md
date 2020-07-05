@@ -18,7 +18,7 @@ We're not reinventing something. We're not making a carbon-copy clone of Goodrea
 
 - Clean design: the Goodreads UI is outdated. Many have been asking for a design refresh for some time. By clean design, we mean a) it looks good and b) it's simple.
 
-- Community first: we want to listen to our users and build the features they're asking for. In the case of Goodreads, in addition to a better design, users have been asking for features such as half stars (which we trump by having a more granular ten-point scale). We're also looking into some other flaws of Goodreads such as having to use HTML for reviews (not very user-friendly) and spammy reviews.
+- Community first: we want to listen to our users and build the features they're asking for. In the case of Goodreads, in addition to a better design, users have been asking for features such as half stars (which we trump by having a more granular ten-point scale). We're also looking into some other flaws of Goodreads such as having to use HTML for reviews (not very user-friendly) and spammy reviews. And these are just some examples of the many, many requested features that have been lingering in the ether for years.
 
 - Quick: the Goodreads website is OK, but the mobile apps are slow.
 
