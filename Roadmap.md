@@ -2,7 +2,6 @@ This roadmap highlights the broad overview of the project's direction, as oppose
 
 Short-term:
 - [ ] Change H2 to MySQL
-- [ ] User registration for accounts
 - [ ] Export data to JSON
 - [X] Add continuous integration with Travis CI
 - [ ] Add reading goal (number of books or pages to read before the end of the year)
@@ -11,6 +10,8 @@ Short-term:
 - [ ] Deploy the project (e.g. to Heroku)
 
 Medium-term:
+- [ ] User registration for accounts
+- [ ] Import books from Goodreads
 - [ ] Let users share a shelf with someone else through a URL
 
 Long-term:
