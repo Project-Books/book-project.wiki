@@ -5,8 +5,8 @@ Short-term:
 - [ ] Export data to JSON
 - [X] Add continuous integration with Travis CI
 - [ ] Add reading goal (number of books or pages to read before the end of the year)
-  - [ ] Show how many books a user has read in a year
-  - [ ] Show how many books ahead or behind schedule someone is
+  - [ ] Show how many books/pages a user has read in a year
+  - [ ] Show how many books or pages ahead or behind schedule the user is
 - [ ] Deploy the project (e.g. to Heroku)
 
 Medium-term:
