@@ -4,6 +4,10 @@ The following software tools are what we use for analysing our code.
 
 We're using Checkstyle to check for any code style violations. You can run this using the command `./mvnw validate`.
 
+## Codecov
+
+For tracking test coverage, we're using [Codecov](https://codecov.io/).
+
 ## Better Code Hub
 
 [Better Code Hub](https://bettercodehub.com/) is used to analyse our code to identify areas for improvement.
