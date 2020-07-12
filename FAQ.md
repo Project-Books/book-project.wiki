@@ -23,3 +23,7 @@ We're not reinventing something. We're not making a carbon-copy clone of Goodrea
 - Quick: the Goodreads website is OK, but the mobile apps are slow.
 
 - Privacy first: Amazon doesn't have the best reputation when it comes to privacy and, unfortunately, Amazon owns Goodreads. From something as seemingly innocuous as the books someone likes, a lot can be extrapolated (see the [BBC 'Secrets of Silicon Valley' documentary clip](https://www.bbc.co.uk/programmes/p05bw5jg)). We aim to collect as little data as possible, we're going to be very transparent about what we do collect and we won't do anything nefarious with your data.
+
+**When will the Book Project be deployed?**
+
+Soon, we hope! We don't want to rush into publishing something that we don't believe is production-quality. This means that we need to fix any bugs, add a lot more unit tests to help us catch bugs and we need to add user accounts and registration.
