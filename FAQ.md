@@ -26,6 +26,6 @@ We're not reinventing something. We're not making a carbon-copy clone of Goodrea
 
 **When will the Book Project be deployed?**
 
-Soon, we hope! We don't want to rush into publishing something that we don't believe is production-quality. This means that we need to fix any bugs, add a lot more unit tests to help us catch bugs.
+Soon, we hope! We don't want to rush into publishing something that we don't believe is production-quality. This means that we need to fix any bugs, add a lot more unit tests to help us catch bugs and generally improve the quality of our code.
 
 Functionality-wise, we're nearly ready. What we have currently is simple, but it works well and addresses some needs. The main thing we need to do is have user accounts and allow users to register for accounts.
