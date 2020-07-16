@@ -8,6 +8,9 @@ The code style tools we're using are to ensure that our code style adheres to ou
 
 We're using Checkstyle to check for any code style violations. You can run this using the command `./mvnw validate`.
 
+## Sider
+
+[Sider](https://sider.review) checks pull requests against our [PMD Java](https://github.com/knjk04/book-project/blob/master/pmd/codestyle.xml) rules.
 
 # Code analysis
 
