@@ -4,10 +4,11 @@ Short-term:
 - [ ] Change H2 to MySQL
 - [ ] Export data to JSON
 - [X] Add continuous integration with Travis CI
-- [ ] Add reading goal (number of books or pages to read before the end of the year)
-  - [ ] Show how many books/pages a user has read in a year
-  - [ ] Show how many books or pages ahead or behind schedule the user is
-- [ ] Deploy the project (e.g. to Heroku)
+- [X] Add reading goal (number of books or pages to read before the end of the year)
+  - [X] Show how many books/pages a user has read in a year
+  - [X] Show how many books or pages ahead or behind schedule the user is
+- [ ] Increase test coverage to 90%
+- [ ] Deploy the project
 
 Medium-term:
 - [ ] User registration for accounts
