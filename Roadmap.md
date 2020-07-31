@@ -1,7 +1,7 @@
 This roadmap highlights the broad overview of the project's direction, as opposed to specific features (excluding some notable, major features).
 
 Short-term:
-- [ ] Change H2 to MySQL
+- [X] Change H2 to MySQL
 - [ ] Export data to JSON
 - [X] Add continuous integration with Travis CI
 - [X] Add reading goal (number of books or pages to read before the end of the year)
