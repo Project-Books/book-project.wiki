@@ -8,6 +8,8 @@ Short-term:
   - [X] Show how many books/pages a user has read in a year
   - [X] Show how many books or pages ahead or behind schedule the user is
 - [ ] Increase test coverage to 90%
+- [ ] Move to customisable statistics
+  - Currently, statistics are shown to the user, but they are unable to tweak the statistics to their liking (e.g. showing over a certain time period, hide some statistics, etc.)
 - [ ] Deploy the project
 
 Medium-term:
