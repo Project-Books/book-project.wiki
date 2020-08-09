@@ -28,6 +28,8 @@ We're not reinventing something. We're not making a carbon-copy clone of Goodrea
 
 Soon, we hope! We don't want to rush into publishing something that we don't believe is production-quality. This means that we need to fix any bugs, add a lot more unit tests to help us catch bugs and generally improve the quality of our code.
 
+Currently, our app is not yet stable enough for even an alpha release. We're working hard on fixing this.
+
 Functionality-wise, we're nearly ready. What we have currently is simple, but it works well and addresses some needs. The main thing we need to do is have user accounts and allow users to register for accounts.
 
-You can track what work needs to be completed for the first release on the [first release project board](https://github.com/knjk04/book-project/projects/11)
+You can track what work needs to be completed for the first release on the [first release milestone](https://github.com/knjk04/book-project/milestone/1).
