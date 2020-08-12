@@ -9,7 +9,7 @@ You may find lots of errors for things like the log statements, or the entities 
 ### IntelliJ
     
   <p align="center">
-	<img src="https://github.com/knjk04/book-project/blob/master/media/intellij_annotation_processing.png" alt="Enable IntelliJ annotation processing"/>
+	<img src="https://github.com/knjk04/book-project/blob/master/media/wiki/troubleshooting/intellij_annotation_processing.png" alt="Enable IntelliJ annotation processing"/>
   </p>
     
 To remove the errors in IntelliJ, install the [Lombok plugin](https://plugins.jetbrains.com/plugin/6317-lombok) and enable annotation 
