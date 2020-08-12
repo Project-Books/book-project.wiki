@@ -2,7 +2,19 @@
 
 A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over [Gitter](gitter.im/book-project-community/)
 
-### FlywayException: Validate failed
+## SQL communications link failure
+
+```
+    SQL State : 08S01
+    Error Code : 0
+    Message : Communications link failure
+
+    The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+```
+
+If you see the SQL error above, please ensure that you have successfully ran the database before running the app (see ). For this, you will need to run Docker (better) or your own MySQL server locally (see the [instructions in the README](https://github.com/knjk04/book-project#setup)).
+
+## FlywayException: Validate failed
 
 
 
