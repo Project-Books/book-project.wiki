@@ -2,6 +2,25 @@
 
 A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over [Gitter](gitter.im/book-project-community/)
 
+## Cannot find log statements or the entites do not have constructors (Lombok errors)
+
+You may find lots of errors for things like the log statements, or the entities not having constructors. Below, you can find instructions on how to fix this for IntelliJ and Eclipse.
+
+### IntelliJ
+    
+  <p align="center">
+	<img src="https://github.com/knjk04/book-project/blob/master/media/intellij_annotation_processing.png" alt="Enable IntelliJ annotation processing"/>
+  </p>
+    
+To remove the errors in IntelliJ, install the [Lombok plugin](https://plugins.jetbrains.com/plugin/6317-lombok) and enable annotation 
+processing. This can be done either in the popup window that appears after installing the Lombok plugin or by checking the
+'Enable annotation processing' checkbox in Settings > Build, Execution, Deployment > Compiler > Annotation Processors.
+
+### Eclipse
+
+In Eclipse, you will need to run Maven install before running the project (right click anywhere in the pom.xml and select Run as > Maven install).
+
+
 ## SQL communications link failure
 
 ```
