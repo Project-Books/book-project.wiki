@@ -1,6 +1,4 @@
-# Setup
-
-## Troubleshooting
+# Troubleshooting
 
 A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over [Gitter](gitter.im/book-project-community/)
 
