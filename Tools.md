@@ -27,3 +27,9 @@ To assess code health, we're using [CodeScene](https://codescene.io).
 ## Better Code Hub
 
 [Better Code Hub](https://bettercodehub.com/) is used to analyse our code to identify areas for improvement.
+
+# Testing
+
+## Mockito
+
+We're using [Mockito](https://site.mockito.org/) to mock code when testing. Where possible, we advise use mocking over requiring any Spring services to decrease the time it takes for the test class to run alone (since the Spring context does not have to be loaded).
