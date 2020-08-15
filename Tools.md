@@ -14,7 +14,7 @@ The code analysis tools we're using are to help us write better code by discover
 
 ## Codecov
 
-For tracking test coverage, we're using [Codecov](https://codecov.io/).
+For tracking test coverage, we're using [Codecov](https://codecov.io/gh/knjk04/book-project).
 
 ## Codacy
 
