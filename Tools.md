@@ -8,6 +8,10 @@ The code style tools we're using are to ensure that our code style adheres to ou
 
 We're using Checkstyle to check for any code style violations. You can run this using the command `./mvnw validate`.
 
+## PMD
+
+We have a custom PMD configuration that Codacy checks.
+
 # Code analysis
 
 The code analysis tools we're using are to help us write better code by discovering potential future bottlenecks early.
