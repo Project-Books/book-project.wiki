@@ -16,13 +16,13 @@ The code analysis tools we're using are to help us write better code by discover
 
 For tracking test coverage, we're using [Codecov](https://codecov.io/).
 
+## Codacy
+
+[Codacy](https://app.codacy.com/manual/knjk04/book-project/dashboard) is used to spot possible errors as well as code style violations.
+
 ## CodeScene
 
 To assess code health, we're using [CodeScene](https://codescene.io).
-
-## Codacy
-
-[Codacy](https://app.codacy.com/manual/knjk04/book-project/dashboard)is used to spot possible errors as well as code style violations.
 
 ## Better Code Hub
 
