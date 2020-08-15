@@ -20,13 +20,9 @@ For tracking test coverage, we're using [Codecov](https://codecov.io/gh/knjk04/b
 
 [Codacy](https://app.codacy.com/manual/knjk04/book-project/dashboard) is used to spot possible errors as well as code style violations.
 
-## CodeScene
+## Additional tools
 
-To assess code health, we're using [CodeScene](https://codescene.io).
-
-## Better Code Hub
-
-[Better Code Hub](https://bettercodehub.com/) is used to analyse our code to identify areas for improvement.
+While Codacy is the main one we use, we also use CodeScene and Better Code Hub to identify areas for improvement.
 
 # Testing
 
