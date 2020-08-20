@@ -1,1 +1,1 @@
-Welcome to the book-project wiki!
+Welcome to the Book Project wiki!
