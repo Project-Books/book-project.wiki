@@ -49,3 +49,23 @@ If you see the error above, then you need to run flyway clean:
 ![image](https://user-images.githubusercontent.com/11173328/90000852-96affb80-dc88-11ea-9b4f-a79cf02811f0.png)
 
 - Alternatively (e.g. if using another IDE), run `./mvnw flyway:clean` at the root of the project
+
+## Port 3306 not available (Windows)
+
+If after running `docker-compose up` at the root of the project you get an error similar to the following:
+
+```
+C:\Users\karan\git\book-project>docker-compose up
+Removing book-project_db_1
+Recreating db425df37b9d_book-project_db_1 ...
+Recreating db425df37b9d_book-project_db_1 ... error
+
+ERROR: for db425df37b9d_book-project_db_1  Cannot start service db: Ports are not available: listen tcp 0.0.0.0:3306: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+
+ERROR: for db  Cannot start service db: Ports are not available: listen tcp 0.0.0.0:3306: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ERROR: Encountered errors while bringing up the project.
+```
+
+then another service is using port 3306. Open task manager (ctrl + alt + del), go the `processes` tab and then look for `mysqld.exe` under `background processes`.
+
+Please note that this works only if MySQL is already running and not if another service is using port `3306`.
