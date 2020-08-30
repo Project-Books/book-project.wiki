@@ -73,5 +73,5 @@ then another service is using port 3306.
 - A different service is running
    - Open cmd with administrator privileges
    - Run `netstat -ano`
-   - Look for the process that is running on port `3306` and make a note of the PID number (right-hand column)
+   - Use `ctrl + f` to find the process that is running on port `3306`. Make a note of the PID number (right-hand column)
    - Run `taskkill /PID <PID> /F`. For example, if the PID you noted above was `4504`, you would type in `taskkill /PID 4504 /F`
