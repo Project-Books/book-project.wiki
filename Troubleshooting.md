@@ -66,6 +66,12 @@ ERROR: for db  Cannot start service db: Ports are not available: listen tcp 0.0.
 ERROR: Encountered errors while bringing up the project.
 ```
 
-then another service is using port 3306. Open task manager (ctrl + alt + del), go the `processes` tab and then look for `mysqld.exe` under `background processes`.
+then another service is using port 3306. 
 
-Please note that this works only if MySQL is already running and not if another service is using port `3306`.
+- MySQL is already running:
+   - Open task manager (ctrl + alt + del), go the `processes` tab and then look for `mysqld.exe` under `background processes`.
+- A different service is running
+   - Open cmd with administrator privileges
+   - Run `netstat -ano`
+   - Look for the process that is running on port `3306` and make a note of the PID number (right-hand column)
+   - Run `taskkill /PID <PID> /F`. For example, if the PID you noted above was `4504`, you would type in `taskkill /PID 4504 /F`
