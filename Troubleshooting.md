@@ -20,20 +20,9 @@ processing. This can be done either in the popup window that appears after insta
 
 In Eclipse, you will need to run Maven install before running the project (right click anywhere in the pom.xml and select Run as > Maven install).
 
+## Flyway
 
-## SQL communications link failure
-
-```
-    SQL State : 08S01
-    Error Code : 0
-    Message : Communications link failure
-
-    The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
-```
-
-If you see the SQL error above, please ensure that you have successfully ran the database before running the app (see ). For this, you will need to run Docker (better) or your own MySQL server locally (see the [instructions in the README](https://github.com/knjk04/book-project#setup)).
-
-## FlywayException: Validate failed
+### FlywayException: Validate failed
 
 
 
@@ -51,6 +40,18 @@ If you see the error above, then you need to run flyway clean:
 - Alternatively (e.g. if using another IDE), run `./mvnw flyway:clean` at the root of the project
 
 ## Docker
+
+## SQL communications link failure
+
+```
+    SQL State : 08S01
+    Error Code : 0
+    Message : Communications link failure
+
+    The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+```
+
+If you see the SQL error above, please ensure that you have successfully ran the database before running the app (see ). For this, you will need to run Docker (better) or your own MySQL server locally (see the [instructions in the README](https://github.com/knjk04/book-project#setup)).
 
 ### Port 3306 not available (Windows)
 
