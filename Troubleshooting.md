@@ -50,7 +50,9 @@ If you see the error above, then you need to run flyway clean:
 
 - Alternatively (e.g. if using another IDE), run `./mvnw flyway:clean` at the root of the project
 
-## Port 3306 not available (Windows)
+## Docker
+
+### Port 3306 not available (Windows)
 
 If after running `docker-compose up` at the root of the project you get an error similar to the following:
 
@@ -67,6 +69,8 @@ ERROR: Encountered errors while bringing up the project.
 ```
 
 then another service is using port 3306. 
+
+If you see the `Found orphan containers` warning, then run `docker-compose up --remove-orphans`. Then, continue with the following steps.
 
 - MySQL is already running:
    - Open task manager (ctrl + alt + del), go the `processes` tab and then look for `mysqld.exe` under `background processes`.
