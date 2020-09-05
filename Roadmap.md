@@ -12,7 +12,7 @@ Short-term:
 - [ ] Deploy the project
 
 Medium-term:
-- [ ] Switch from Vaadin to a different framework (e.g. Angular) for greater flexibility if Vaadin becomes cumbersome to tailor
+- [ ] Switch from Vaadin to Angular for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
 - [ ] Make app a progressive web application
 - [ ] Import books from Goodreads
 - [ ] Move to customisable statistics
