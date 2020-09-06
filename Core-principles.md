@@ -20,6 +20,6 @@ The underlying principles are as follows:
    - No ads
    - Allow a user to sign up using a username only (no email)
    - No tracking cookies
-   - No to Google's reCATPCHA, Google Analytics and sign in with Google
+   - No to Google's reCAPTCHA, Google Analytics and sign in with Google
 
 One important thing to note is that we are not averse to creating a social network. We think there can be some benefits to the user of allowing interaction (e.g. scheduling book clubs to recommending books to your real-life friends), but we want to keep privacy in mind. We also don't want to contribute to the 'attention-seeking economy'. 
