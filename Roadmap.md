@@ -13,7 +13,6 @@ Short-term:
 Medium-term:
 - [ ] Switch from Vaadin to Angular for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
 - [ ] Make app a progressive web application
-- [ ] Import books from Goodreads
 - [ ] Move to customisable statistics
   - Currently, statistics are shown to the user, but they are unable to tweak the statistics to their liking (e.g. showing over a certain time period, hide some statistics, etc.)
 - [ ] Let users share a shelf with someone else through a URL
