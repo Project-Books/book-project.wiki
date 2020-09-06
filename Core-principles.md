@@ -1,12 +1,12 @@
-The underlying principles are as follows:
+Our core principles are things that we are going to stick to (and should be accountable if we violate).
 
 - The user at the heart of our design. A lot of people may say this, but when we say it, we mean it.
   - Create a terms & conditions document that is meant to be read (short, concise and free of legal jargon)
   - Listen to what our users want 
 
-- Simple but feature-rich. Goodreads has a lot of customisation, but it sometimes comes at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over new features.
+- Simple but feature-rich & customisable
 
-  - An example is having the predefined shelves ('to read', 'currently reading', 'read' and 'did not finish'). While some users may prefer to not have these shelves, for now, they are mandatory. In the future, however, it may be better to give users the choice of having these predefined shelves when they open the app for the first time after making an account and letting them delete it later if necessary.
+   - Goodreads has a lot of customisation, but it sometimes comes at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over customisation
 
   - Opinionated in what the user needs but allowing the user to customise things to their liking (where having the option to do so would not be overwhelming for the user)
 
