@@ -8,8 +8,12 @@ Short-term:
   - [X] Show how many books/pages a user has read in a year
   - [X] Show how many books or pages ahead or behind schedule the user is
 - [ ] Increase test coverage to as close to 100% (without testing trivial code)
-- [ ] User registration for accounts
+- [ ] User accounts
+  - [X] Account registration
+  - [ ] Delete account
+  - [ ] Change password
 - [ ] Deploy the project
+- [ ] Import books from Goodreads
 
 Medium-term:
 - [ ] Switch from Vaadin to Angular for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
