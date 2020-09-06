@@ -1,6 +1,8 @@
 The underlying principles are as follows:
 
 - The user at the heart of our design. A lot of people may say this, but when we say it, we mean it.
+  - Create a terms & conditions document that is meant to be read (short, concise and free of legal jargon)
+  - Listen to what our users want 
 
 - Simple but feature-rich. Goodreads has a lot of customisation, but it sometimes comes at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over new features.
 
@@ -20,4 +22,4 @@ The underlying principles are as follows:
    - No tracking cookies
    - No to Google's reCATPCHA, Google Analytics and sign in with Google
 
-One important thing to note is that we are not averse to creating a social network. We think there can be some benefits to the user of allowing interaction (e.g. scheduling book clubs), but we want to keep privacy in mind. We also don't want to contribute to the 'attention-seeking economy'. 
+One important thing to note is that we are not averse to creating a social network. We think there can be some benefits to the user of allowing interaction (e.g. scheduling book clubs to recommending books to your real-life friends), but we want to keep privacy in mind. We also don't want to contribute to the 'attention-seeking economy'. 
