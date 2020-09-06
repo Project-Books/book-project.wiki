@@ -2,7 +2,7 @@ This roadmap highlights the broad overview of the project's direction, as oppose
 
 Short-term:
 - [X] Change H2 to MySQL
-- [ ] Export data to JSON
+- [X] Export data to JSON
 - [X] Add continuous integration with Travis CI
 - [X] Add reading goal (number of books or pages to read before the end of the year)
   - [X] Show how many books/pages a user has read in a year
