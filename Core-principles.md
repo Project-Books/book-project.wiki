@@ -8,7 +8,7 @@ Our core principles are things that we are going to stick to (and should be acco
 
    - Goodreads has a lot of customisation, but it sometimes comes at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over customisation
 
-  - Opinionated in what the user needs but allowing the user to customise things to their liking (where having the option to do so would not be overwhelming for the user)
+  - Balancing being opinionated in what the user needs with allowing the user to customise things to their liking
 
   - This approach extends beyond the UI/UX to include the code and documentation
 
