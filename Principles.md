@@ -15,3 +15,5 @@ The underlying principles are as follows:
 - User privacy at the forefront of the design
    - No ads
    - Allow a user to sign up using a username only (no email)
+   - No tracking cookies
+   - No to Google's reCATPCHA, Google Analytics and sign in with Google
