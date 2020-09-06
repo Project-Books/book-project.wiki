@@ -20,4 +20,4 @@ The underlying principles are as follows:
    - No tracking cookies
    - No to Google's reCATPCHA, Google Analytics and sign in with Google
 
-One important thing to note is that while 
+One important thing to note is that we are not averse to creating a social network. We think there can be some benefits to the user of allowing interaction (e.g. scheduling book clubs), but we want to keep privacy in mind. We also don't want to contribute to the 'attention-seeking economy'. 
