@@ -1,12 +1,7 @@
 This roadmap highlights the broad overview of the project's direction, as opposed to specific features (excluding some notable, major features). If you want to follow the specific features we're looking to implement ahead of our first release, see our [first release milestone](https://github.com/knjk04/book-project/milestone/1).
 
 Short-term:
-- [X] Change H2 to MySQL
 - [X] Export data to JSON
-- [X] Add continuous integration with Travis CI
-- [X] Add reading goal (number of books or pages to read before the end of the year)
-  - [X] Show how many books/pages a user has read in a year
-  - [X] Show how many books or pages ahead or behind schedule the user is
 - [ ] Increase test coverage to as close to 100% (without testing trivial code)
 - [ ] User accounts
   - [X] Account registration
