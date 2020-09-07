@@ -6,7 +6,7 @@ This was considered before starting the project. However, at present, a sufficie
 
 Besides, adding manual input is only the first part of the process. Platforms like Goodreads have this, too: if no such book exists in the catalogue, users can add their own books. 
 
-Our long-term plan (see the roadmap) is to create our own library catalogue of books that users can search from. This library will also be open-source. This is a gargantuan undertaking, so we're not starting out making that. We want to have users be able to search for books from a large catalogue as well as add their own books.
+Our long-term plan (see our [roadmap](https://github.com/knjk04/book-project/wiki/Roadmap)) is to create our own library catalogue of books that users can search from. This library will also be open-source. This is a gargantuan undertaking, so we're not starting out making that. We want to have users be able to search for books from a large catalogue as well as add their own books.
 
 **It’s been done before, and Goodreads does a fair job at it. Why reinvent the wheel?**
 
