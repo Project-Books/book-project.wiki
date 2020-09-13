@@ -85,4 +85,6 @@ If you see the `Found orphan containers` warning, then run `docker-compose up --
 
 ### Webpack error
 
+![image](https://user-images.githubusercontent.com/11173328/93012508-fdcb1380-f598-11ea-823e-f44f77a750d9.png)
+
 If you get a webpack error, then try running `mvn clean package`
