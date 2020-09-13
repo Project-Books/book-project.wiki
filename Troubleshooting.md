@@ -41,7 +41,7 @@ If you see the error above, then you need to run flyway clean:
 
 ## Docker
 
-## SQL communications link failure
+### SQL communications link failure
 
 ```
     SQL State : 08S01
@@ -80,3 +80,9 @@ If you see the `Found orphan containers` warning, then run `docker-compose up --
    - Run `netstat -ano`
    - Use `ctrl + f` to find the process that is running on port `3306`. Make a note of the PID number (right-hand column)
    - Run `taskkill /PID <PID> /F`. For example, if the PID you noted above was `4504`, you would type in `taskkill /PID 4504 /F`
+
+## Running the app
+
+### Webpack error
+
+If you get a webpack error, then try running `mvn clean package`
