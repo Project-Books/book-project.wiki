@@ -30,6 +30,6 @@ Soon, we hope! We don't want to rush into publishing something that we don't bel
 
 Currently, our app is not yet stable enough for even an alpha release. We're working hard on fixing this.
 
-Functionality-wise, we're nearly ready. What we have currently is simple, but it works well and addresses some needs. The main thing we need to do is have user accounts and allow users to register for accounts.
+Functionality-wise, we're nearly ready. What we have currently is simple, but it works well and addresses some needs. The main things we need to do before we release are to let a user delete their account, reset their password and not have data shared between accounts.
 
 You can track what work needs to be completed for the first release on the [first release milestone](https://github.com/knjk04/book-project/milestone/1).
