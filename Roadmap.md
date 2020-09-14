@@ -11,7 +11,7 @@ Short-term:
 - [ ] Import books from Goodreads
 
 Medium-term:
-- [ ] Switch from Vaadin to Angular for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
+- [ ] Migrate from Vaadin to React for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
 - [ ] Make app a progressive web application
 - [ ] Move to customisable statistics
   - Currently, statistics are shown to the user, but they are unable to tweak the statistics to their liking (e.g. showing over a certain time period, hide some statistics, etc.)
