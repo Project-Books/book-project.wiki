@@ -16,17 +16,14 @@ We have a custom PMD configuration that Codacy checks.
 
 The code analysis tools we're using are to help us write better code by discovering potential future bottlenecks early.
 
-## Codecov
+- [Codecov](https://codecov.io/gh/knjk04/book-project) for tracking test coverage.
 
-For tracking test coverage, we're using [Codecov](https://codecov.io/gh/knjk04/book-project).
-
-## Codacy
-
-[Codacy](https://app.codacy.com/manual/knjk04/book-project/dashboard) is used to spot possible errors as well as code style violations.
+- [SonarCloud](https://sonarcloud.io/dashboard?id=com.karankumar%3Abook-project). We also recommend the [SonarLint IDE plugin](https://www.sonarlint.org/)
 
 ## Additional tools
 
-While Codacy is the main one we use, we also use CodeScene and Better Code Hub to identify areas for improvement.
+While Codecov and SonarCloud are the main two we use, we also use 
+[Codacy](https://app.codacy.com/manual/knjk04/book-project/dashboard), CodeScene and Better Code Hub to identify areas for improvement.
 
 # Testing
 
