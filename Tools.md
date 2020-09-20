@@ -16,7 +16,7 @@ We have a custom PMD configuration that Codacy checks.
 
 The code analysis tools we're using are to help us write better code by discovering potential future bottlenecks early.
 
-- [Codecov](https://codecov.io/gh/knjk04/book-project) for tracking test coverage.
+- [Codecov](https://codecov.io/gh/Project-Books/book-project) for tracking test coverage.
 
 - [SonarCloud](https://sonarcloud.io/dashboard?id=com.karankumar%3Abook-project). We also recommend the [SonarLint IDE plugin](https://www.sonarlint.org/)
 
