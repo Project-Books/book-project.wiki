@@ -8,11 +8,12 @@ Short-term:
   - [ ] Delete account
   - [ ] Change password
 - [ ] Deploy the project
+- [ ] Migrate from Vaadin to React for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
 - [ ] Import books from Goodreads
 
 Medium-term:
-- [ ] Migrate from Vaadin to React for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
-- [ ] Make app a progressive web application
+- [ ] Add a project site
+- [ ] Make the app a progressive web application
 - [ ] Move to customisable statistics
   - Currently, statistics are shown to the user, but they are unable to tweak the statistics to their liking (e.g. showing over a certain time period, hide some statistics, etc.)
 - [ ] Let users share a shelf with someone else through a URL
@@ -21,3 +22,4 @@ Long-term:
 - [ ] Add a catalogue of books to search from (in addition to a user being able to add their own)
   * Not using a third-party API, but a custom-built, open-source API or data source
 - [ ] Change the name of the project to something catchier
+- [ ] Considering developing native mobile apps (iOS & Android) if there is sufficient demand and we have the resources to do so
