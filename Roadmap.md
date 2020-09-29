@@ -2,7 +2,7 @@ This roadmap highlights the broad overview of the project's direction, as oppose
 
 Short-term:
 - [X] Export data to JSON
-- [ ] Increase test coverage to as close to 100% (without testing trivial code)
+- [ ] Increase test coverage to at least 90%
 - [ ] User accounts
   - [X] Account registration
   - [ ] Delete account
