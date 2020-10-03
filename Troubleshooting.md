@@ -81,6 +81,10 @@ If you see the `Found orphan containers` warning, then run `docker-compose up --
    - Use `ctrl + f` to find the process that is running on port `3306`. Make a note of the PID number (right-hand column)
    - Run `taskkill /PID <PID> /F`. For example, if the PID you noted above was `4504`, you would type in `taskkill /PID 4504 /F`
 
+## The system cannot file the file specified
+
+Try running `docker system prune`. Next, try your the docker-compose command you ran again.
+
 ## Building the app
 
 If you're having issues with building the app, try deleting Maven's `.m2` folder. This can usually be found in `/home/<username>/.m2`
