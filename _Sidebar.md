@@ -16,4 +16,6 @@ Documentation
 
 * [Tools we use](https://github.com/Project-Books/book-project/wiki/Tools)
 
+Maintaining
+
 * [Code of conduct resolutions](https://github.com/knjk04/book-project/blob/master/docs/conduct/resolutions.md)
