@@ -1,6 +1,6 @@
 Contributing
 
-* [Contributing](https://github.com/Project-Books/book-project/wiki/Troubleshooting)
+* [Troubleshooting](https://github.com/Project-Books/book-project/wiki/Troubleshooting)
 
 Project management
 
