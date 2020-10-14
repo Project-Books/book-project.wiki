@@ -1,11 +1,11 @@
 Contributing
 
-* https://github.com/Project-Books/book-project/wiki/Troubleshooting
+* [Contributing](https://github.com/Project-Books/book-project/wiki/Troubleshooting)
 
 Project management
 
-* https://github.com/Project-Books/book-project/wiki/Roadmap
+* [Roadmap](https://github.com/Project-Books/book-project/wiki/Roadmap)
 
 Documentation
 
-* https://github.com/Project-Books/book-project/wiki/Tools
+* [Tools we use](https://github.com/Project-Books/book-project/wiki/Tools)
