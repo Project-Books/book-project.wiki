@@ -19,3 +19,5 @@ Documentation
 Maintaining
 
 * [Code of conduct resolutions](https://github.com/knjk04/book-project/blob/master/docs/conduct/resolutions.md)
+
+* [Code reviews](https://github.com/knjk04/book-project/blob/master/docs/CODE_REVIEWS.md)
