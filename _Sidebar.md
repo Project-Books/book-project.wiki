@@ -21,3 +21,5 @@ Maintaining
 * [Code of conduct resolutions](https://github.com/knjk04/book-project/blob/master/docs/conduct/resolutions.md)
 
 * [Code reviews](https://github.com/knjk04/book-project/blob/master/docs/CODE_REVIEWS.md)
+
+* [Core team](https://github.com/Project-Books/book-project/blob/master/docs/maintainers/CORE_TEAM.md)
