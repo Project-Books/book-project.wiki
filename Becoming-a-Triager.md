@@ -1,0 +1,28 @@
+## Prerequisites
+
+After you have had at least two pull requests merged in (so that you understand our process of working), you can help us triage issues and pull requests.
+
+You will also need to join our Slack workspace.
+
+## What it involves
+
+- Helping to add labels to issues by following our labelling conventions
+- Checking up on people who have been assigned seven days ago to an issue but have not provided an update (which may be on Slack) or created a pull request
+- Close issues if we have not heard back from the person for two weeks
+- Sending short thank you messages when someone creates a pull request and informing them that we will review it shortly
+- Informing new contributors that they can only be assigned to one issue at a time
+
+As a triager, you are representing our project. Consequently, we hold you to high standards and expect you to adhere to our code of conduct at all times (be kind and welcoming). 
+
+## Removing a triager
+
+In the following exceptional circumstances, you can be removed as a triager:
+
+- Violating the code of conduct or contributing guidelines
+- Abusing the role
+- Lack of participation for more than 2 months
+
+## Acknowledgements
+
+
+This page has been adapted from the Express.JS [Express Triager Guide](https://github.com/expressjs/express/blob/master/Triager-Guide.md).
