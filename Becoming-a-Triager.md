@@ -14,6 +14,10 @@ You will also need to join our Slack workspace.
 
 As a triager, you are representing our project. Consequently, we hold you to high standards and expect you to adhere to our code of conduct at all times (be kind and welcoming). You will also need to stay up-to-date with our code of conduct and contributing guidelines.
 
+## How to become a triager
+
+Message 'Karan Kumar' on Slack (publicly or privately) and confirm that you have read and agree to this document.
+
 ## Removing a triager
 
 In the following exceptional circumstances, you can be removed as a triager:
