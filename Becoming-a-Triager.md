@@ -8,9 +8,10 @@ You will also need to join our Slack workspace.
 
 - Helping to add labels to issues by following our labelling conventions
 - Checking up on people who have been assigned seven days ago to an issue but have not provided an update (which may be on Slack) or created a pull request
-- Close issues if we have not heard back from the person for two weeks
 - Sending short thank you messages when someone creates a pull request and informing them that we will review it shortly
 - Informing new contributors that they can only be assigned to one issue at a time
+
+This list may change over time. If it does, we'll check in with you to ensure you are still happy to be a triager.
 
 As a triager, you are representing our project. Consequently, we hold you to high standards and expect you to adhere to our code of conduct at all times (be kind and welcoming). You will also need to stay up-to-date with our code of conduct and contributing guidelines.
 
