@@ -16,7 +16,7 @@ As a triager, you are representing our project. Consequently, we hold you to hig
 
 ## How to become a triager
 
-Message 'Karan Kumar' on Slack (publicly or privately) and confirm that you have read and agree to this document.
+Message 'Karan Kumar' (@[knjk04](https://github.com/knjk04)) on Slack (publicly or privately) and confirm that you have read and agree to this document.
 
 ## Removing a triager
 
