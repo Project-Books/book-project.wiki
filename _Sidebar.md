@@ -23,3 +23,5 @@ Maintaining
 * [Code reviews](https://github.com/knjk04/book-project/blob/master/docs/CODE_REVIEWS.md)
 
 * [Core team](https://github.com/Project-Books/book-project/blob/master/docs/maintainers/CORE_TEAM.md)
+
+- [Becoming a Triager](https://github.com/Project-Books/book-project/wiki/Becoming-a-Triager)
