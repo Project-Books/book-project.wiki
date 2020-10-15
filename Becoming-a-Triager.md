@@ -12,7 +12,7 @@ You will also need to join our Slack workspace.
 - Sending short thank you messages when someone creates a pull request and informing them that we will review it shortly
 - Informing new contributors that they can only be assigned to one issue at a time
 
-As a triager, you are representing our project. Consequently, we hold you to high standards and expect you to adhere to our code of conduct at all times (be kind and welcoming). 
+As a triager, you are representing our project. Consequently, we hold you to high standards and expect you to adhere to our code of conduct at all times (be kind and welcoming). You will also need to stay up-to-date with our code of conduct and contributing guidelines.
 
 ## Removing a triager
 
