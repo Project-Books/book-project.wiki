@@ -1,5 +1,3 @@
-# Troubleshooting
-
 A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over [Slack](https://join.slack.com/t/teambookproject/shared_invite/zt-h6vx3n8l-KN8QnO50r7QWZHgHFnFdPw)
 
 ## Cannot find log statements or the entities do not have constructors (Lombok errors)
