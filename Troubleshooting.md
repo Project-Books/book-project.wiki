@@ -92,3 +92,9 @@ If you're having issues with building the app, try deleting Maven's `.m2` folder
 ![image](https://user-images.githubusercontent.com/11173328/93012508-fdcb1380-f598-11ea-823e-f44f77a750d9.png)
 
 If you get a webpack error, then try running `mvn clean package`
+
+### Failed to determine a suitable driver class
+
+![image](https://user-images.githubusercontent.com/11173328/96374517-28e1ed80-116b-11eb-832f-ceb79cd98943.png)
+
+If you're running the app from within your IDE and you get the 'Failed to determine a suitable driver class', ensure that you have passed in the profile you want to run (e.g. dev) into the VM options of your IDE. The screenshot above shows how to set the dev profile in IntelliJ.
