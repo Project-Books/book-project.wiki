@@ -1,8 +1,32 @@
-Our core principles are things that we are going to stick to (and should be accountable if we violate).
+Our core principles are things that we are going to stick to (and should be accountable if we every do violate). As time goes on, we may also add new principles if they are especially important to us.
 
-- The user at the heart of our design. A lot of people may say this, but when we say it, we mean it.
+## User
+
+The user at the heart of our design. A lot of people may say this, but when we say it, we mean it. How can you believe us? We're not here to make a profit -- in fact, we don't make any money whatsoever. We're just doing this for the fun of it
+
+Here's a couple of examples:
   - Create a terms & conditions document that is meant to be read (short, concise and free of legal jargon)
-  - Listen to what our users want 
+  - Listen to what our users want and act on it 
+  - Make the app quick
+
+## Privacy
+
+We're spooked by what and how much data the big tech companies collect, so we're not going to make the same mistakes. A simple test here for us is if we didn't create the Book Project, would we be comfortable using it? We'll be collecting as little information as possible from our users
+
+Sometimes, we're led to believe that user privacy comes as a compromise to building an amazing service. We don't buy that.
+
+Here's some things that we're against:
+- Adverts
+- Asking for too much information like a user's address or full name
+- Tracking cookies
+- Google's reCAPTCHA, Google Analytics, etc.
+- Sign in with Google or Facebook
+
+Signing up with an email address can be handy to prevent a user from needing to remember another username (if they don't use a password manager). Still, some users may not want to associate their account with their email address. We'll be providing a choice -- you can sign up with either a username or your email address.
+
+Transparency is key here. Whatever we do collect will be documented in a concise easy-to-read format. If our privacy policy is pages long, we don't see that as being transparent. It needs to be easily and quickly digestible, otherwise few people will read it.
+
+## Simplicity
 
 - Simple but feature-rich & customisable
 
@@ -12,14 +36,20 @@ Our core principles are things that we are going to stick to (and should be acco
 
   - This approach extends beyond the UI/UX to include the code and documentation
 
-- Clean, modern UI that looks good (Cf. Goodreads and LibraryThing)
+## Good-looking UI
 
-- Quick (Cf. Goodreads)
+Since appearance is in the eye of the beholder, it will hard, if not impossible, to please everyone. We're trying to make it look as good as possible for as many people as possible.
 
-- User privacy at the forefront of the design
-   - No ads
-   - Allow a user to sign up using a username only (no email)
-   - No tracking cookies
-   - No to Google's reCAPTCHA, Google Analytics and sign in with Google
+## Solidly built
 
-One important thing to note is that we are not averse to creating a social network. We think there can be some benefits to the user of allowing interaction (e.g. scheduling book clubs to recommending books to your real-life friends), but we want to keep privacy in mind. We also don't want to contribute to the 'attention-seeking economy'. 
+The other principles are mostly about the end-user. This principle is about our code. 
+
+- Write good, clean code that's maintainable. Includes frequent refactoring and adhering to principles like SOLID
+- Use the best tool for the job, not just sticking to what we currently know
+   - E.g. Vaadin is not the best framework for us, so're switching to React
+
+We may slip on this from time to time. That's fine as long as we pick ourselves back up and ensure we're constantly learning how to write better code and design a better system
+
+## Welcoming 
+
+We're building a welcoming community both from the open-source development viewpoint but also within the app
