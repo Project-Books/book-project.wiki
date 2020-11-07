@@ -28,11 +28,11 @@ Transparency is key here. Whatever we do collect will be documented in a concise
 
 ## Simplicity
 
-- Simple but feature-rich & customisable
+Simple but feature-rich & customisable:
 
-   - Goodreads has a lot of customisation, but it sometimes comes at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over customisation
+- Goodreads has a lot of customisation, but it sometimes comes at the expense of simplicity. When there is a trade-off to be made, simplicity should be preferred over customisation
 
-  - Balancing being opinionated in what the user needs with allowing the user to customise things to their liking
+- Balancing being opinionated in what the user needs with allowing the user to customise things to their liking
 
 ## Good-looking UI
 
