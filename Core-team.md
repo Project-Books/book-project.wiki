@@ -31,8 +31,7 @@ Amit ([@amit1307](https://github.com/amit1307))
 Maintainers have made regular and several significant contributions to the project over an extended period. Usually, the contributions are code, but it does not have to be. 
 Maintainers could have made important contributions in, for example, design or documentation. 
 
-A maintainer may have a particular area of expertise. You can then reach out to them should you need any help. We encourage the 
-communication to happen over our public Slack [#book-project channel](https://teambookproject.slack.com/archives/C01AGDC5X1S) rather than privately so that others can also benefit from the responses. It can also help to settle disputes if we can all see the exchange(s). 
+A maintainer may have a particular area of expertise. You can then reach out to them should you need any help. We encourage the communication to happen over our public Slack #help rather than privately so that others can also benefit from the responses. It can also help to settle disputes if we can all see the exchange(s). 
 
 While everyone can help shape the direction of the project, this is particularly true of maintainers, as the owner and other maintainers may lean on each other.
 
@@ -41,10 +40,9 @@ As a regular committer, they can be given access rights to commit to the project
 ### Responsibilities
 
 A maintainer is expected to make regular, meaningful commits to the project. 'Regular' is intentionally vague as we appreciate that different people have different levels
-of free time that they can spend on the project outside of the rest of their busy lives. Therefore, this is something that should be agreed upon with the owner. For 
-example, if can only contribute once a month, that may be fine. The important thing is that the frequency of work is agreed upon.
+of free time that they can spend on the project outside of the rest of their busy lives. Therefore, this is something that should be agreed upon with the owner. For example, if can only contribute once a month, that may be fine. The important thing is that the frequency of work is agreed upon.
 
-When a build breaks or when we have high-priority bugs to fix, we depend on the owner and maintainers to help create fix or create a patch for them quickly.
+When a build breaks or when we have high-priority bugs to fix, we depend on the owner and maintainers to help fix or create a patch for them quickly.
 
 In addition to regularly committing, a maintainer is expected to review pull requests regularly. As before, the definition of 'regular' should be agreed with the owner.
 In general, we try to review pull requests within seven days (regular days, not working days) of having received them. If this is not feasible for you, please discuss
