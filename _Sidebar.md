@@ -22,6 +22,6 @@ Maintaining
 
 * [Code reviews](https://github.com/Project-Books/book-project/wiki/Code-reviews)
 
-* [Core team](https://github.com/Project-Books/book-project/blob/master/docs/maintainers/CORE_TEAM.md)
+* [Core team](https://github.com/Project-Books/book-project/wiki/Core-team)
 
 - [Becoming a Triager](https://github.com/Project-Books/book-project/wiki/Becoming-a-Triager)
