@@ -24,4 +24,6 @@ Maintaining
 
 * [Core team](https://github.com/Project-Books/book-project/wiki/Core-team)
 
+- [Becoming a maintainer](https://github.com/Project-Books/book-project/wiki/Becoming-a-maintainer)
+
 - [Becoming a Triager](https://github.com/Project-Books/book-project/wiki/Becoming-a-Triager)
