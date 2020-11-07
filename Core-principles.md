@@ -34,8 +34,6 @@ Transparency is key here. Whatever we do collect will be documented in a concise
 
   - Balancing being opinionated in what the user needs with allowing the user to customise things to their liking
 
-  - This approach extends beyond the UI/UX to include the code and documentation
-
 ## Good-looking UI
 
 Since appearance is in the eye of the beholder, it will hard, if not impossible, to please everyone. We're trying to make it look as good as possible for as many people as possible.
