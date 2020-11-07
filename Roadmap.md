@@ -1,10 +1,8 @@
 This roadmap highlights the broad overview of the project's direction, as opposed to specific features (excluding some notable, major features). If you want to follow the specific features we're looking to implement ahead of our first release, see our [first release milestone](https://github.com/knjk04/book-project/milestone/1).
 
 Short-term:
-- [X] Export data to JSON
 - [ ] Increase test coverage to at least 90%
 - [ ] User accounts
-  - [X] Account registration
   - [ ] Delete account
   - [ ] Change password
 - [ ] Deploy the project
