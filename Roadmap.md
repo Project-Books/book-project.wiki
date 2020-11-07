@@ -8,6 +8,7 @@ Short-term:
 - [ ] Deploy the project
 - [ ] Migrate from Vaadin to React for greater flexibility (as Vaadin is slowly becoming cumbersome to tailor)
 - [ ] Import books from Goodreads
+- [ ] Design a new UI (mockups and wireframes)
 
 Medium-term:
 - [ ] Add a project site
@@ -21,3 +22,4 @@ Long-term:
   * Not using a third-party API, but a custom-built, open-source API or data source
 - [ ] Change the name of the project to something catchier
 - [ ] Considering developing native mobile apps (iOS & Android) if there is sufficient demand and we have the resources to do so
+- [ ] Support other languages (French, German, Spanish, etc.)
