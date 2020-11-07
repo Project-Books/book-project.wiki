@@ -1,5 +1,7 @@
 This roadmap highlights the broad overview of the project's direction, as opposed to specific features (excluding some notable, major features). If you want to follow the specific features we're looking to implement ahead of our first release, see our [first release milestone](https://github.com/knjk04/book-project/milestone/1).
 
+The roadmap is aligned with our [vision](https://github.com/Project-Books/book-project/blob/master/VISION.md).
+
 Short-term:
 - [ ] Increase test coverage to at least 90%
 - [ ] User accounts
