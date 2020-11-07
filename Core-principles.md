@@ -9,6 +9,8 @@ Here's a couple of examples:
   - Listen to what our users want and act on it 
   - Make the app quick
 
+Some users may like the social network experience -- seeing what their 'real-life' friends are reading. But not all do. Social networks also have associations with privacy concerns. How are we different? For starters, we're not pushing the social network experience on anyone. We're making it opt-in; by default, you can just use it a service to discover and catalogue books without any of the distracting social network elements.
+
 ## Privacy
 
 We're spooked by what and how much data the big tech companies collect, so we're not going to make the same mistakes. A simple test here for us is if we didn't create the Book Project, would we be comfortable using it? We'll be collecting as little information as possible from our users
