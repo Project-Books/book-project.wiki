@@ -24,8 +24,6 @@ Here's some things that we're against:
 - Google's reCAPTCHA, Google Analytics, etc.
 - Sign in with Google or Facebook
 
-Signing up with an email address can be handy to prevent a user from needing to remember another username (if they don't use a password manager). Still, some users may not want to associate their account with their email address. We'll be providing a choice -- you can sign up with either a username or your email address.
-
 Transparency is key here. Whatever we do collect will be documented in a concise easy-to-read format. If our privacy policy is pages long, we don't see that as being transparent. It needs to be easily and quickly digestible, otherwise few people will read it.
 
 ## Simplicity
@@ -52,4 +50,10 @@ We may slip on this from time to time. That's fine as long as we pick ourselves 
 
 ## Welcoming 
 
-We're building a welcoming community both from the open-source development viewpoint but also within the app
+We're building a welcoming community both from the open-source development viewpoint but also within the app.
+
+## Changes
+
+In the interest of transparency, we will list and briefly explain any changes to our core principles here.
+
+1. We initially planned to allow for both signing up with a username (for privacy reasons) or an email address. However, for the time being, we've decided to only allow registering with an email address. This is to make it easier for us to verify accounts by sending confirmation emails, which can help mitigate against people creating 'fake' accounts. It can also help users reset their password. However, if there is sufficient demand for signing up with a username instead of an email address, we will revisit this decision and look at how we can handle our concerns above. We are still committed to our users' privacy.
