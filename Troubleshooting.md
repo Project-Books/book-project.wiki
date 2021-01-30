@@ -96,3 +96,29 @@ If you get a webpack error, then try running `mvn clean package`
 ![image](https://user-images.githubusercontent.com/11173328/96374517-28e1ed80-116b-11eb-832f-ceb79cd98943.png)
 
 If you're running the app from within your IDE and you get the 'Failed to determine a suitable driver class', ensure that you have passed in the profile you want to run (e.g. dev) into the VM options of your IDE. The screenshot above shows how to set the dev profile in IntelliJ.
+
+### Application failed to start
+
+This error occurs when another process (e.g. another Spring Boot application) is using port 8080.
+
+```
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 1234 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 1234 or configure this application to listen on another port.
+```
+
+If you see an 'Application failed to start' error like the above, you can either try to kill the process that is using that port or, as a temporary measure, change the server port in `resources/application.properties` by adding the following line:
+
+```
+server.port=1234
+```
+
+You can choose whatever free port you want. If you follow this approach, please ensure you revert the change before committing.
