@@ -1,4 +1,4 @@
-A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over [Slack](https://join.slack.com/t/teambookproject/shared_invite/zt-kss928q8-zT73FmmlV6HmXE1rhourbw)
+A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over Slack (the invitation link's in the [README](https://github.com/Project-Books/book-project/blob/master/README.md)) or by creating a new [Q&A GitHub discussion](https://github.com/Project-Books/book-project/discussions/categories/q-a).
 
 ## Cannot find log statements or the entities do not have constructors (Lombok errors)
 
@@ -79,11 +79,11 @@ If you see the `Found orphan containers` warning, then run `docker-compose up --
    - Use `ctrl + f` to find the process that is running on port `3306`. Make a note of the PID number (right-hand column)
    - Run `taskkill /PID <PID> /F`. For example, if the PID you noted above was `4504`, you would type in `taskkill /PID 4504 /F`
 
-## Building the app
+## Building the backend
 
 If you're having issues with building the app, try deleting Maven's `.m2` folder. This can usually be found in `/home/<username>/.m2`
 
-## Running the app
+## Running the backend
 
 ### Webpack error
 
