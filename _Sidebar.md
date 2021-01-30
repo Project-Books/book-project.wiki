@@ -14,6 +14,8 @@ Project management
 
 Documentation
 
+* [Connect to database in IntelliJ ultimate](https://github.com/Project-Books/book-project/wiki/Connect-to-database-inside-IntelliJ-Ultimate)
+
 * [Tools we use](https://github.com/Project-Books/book-project/wiki/Tools)
 
 Maintaining
