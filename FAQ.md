@@ -24,12 +24,8 @@ We're not reinventing something. We're not making a carbon-copy clone of Goodrea
 
 - Privacy first: Amazon doesn't have the best reputation when it comes to privacy and, unfortunately, Amazon owns Goodreads. From something as seemingly innocuous as the books someone likes, a lot can be extrapolated (see the [BBC 'Secrets of Silicon Valley' documentary clip](https://www.bbc.co.uk/programmes/p05bw5jg)). We aim to collect as little data as possible, we're going to be very transparent about what we do collect and we won't do anything nefarious with your data.
 
-**When will the Book Project be deployed?**
+**When will the Book Project be deployed to real users?**
 
 Soon, we hope! We don't want to rush into publishing something that we don't believe is production-quality. This means that we need to fix any bugs, add a lot more unit tests to help us catch bugs and generally improve the quality of our code.
 
-Currently, our app is not yet stable enough for even an alpha release. We're working hard on fixing this.
-
-Functionality-wise, we're nearly ready. What we have currently is simple, but it works well and addresses some needs. The main things we need to do before we release are to let a user delete their account, reset their password and not have data shared between accounts.
-
-You can track what work needs to be completed for the first release on the [first release milestone](https://github.com/knjk04/book-project/milestone/1).
+We have a demo for our first version (see the [README](https://github.com/Project-Books/book-project)). 
