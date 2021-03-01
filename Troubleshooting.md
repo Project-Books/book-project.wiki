@@ -35,7 +35,7 @@ If you see the error above, then you need to run flyway clean:
 
 ![image](https://user-images.githubusercontent.com/11173328/90000852-96affb80-dc88-11ea-9b4f-a79cf02811f0.png)
 
-- Alternatively (e.g. if using another IDE), run `./mvnw flyway:clean` at the root of the project
+- Alternatively, run `./mvnw flyway:clean` (Unix) or `mvnw.cmd flyway:clean` at the root of the project (or in the backend/ directory if it's 0.2.0)
 
 ## Docker
 
