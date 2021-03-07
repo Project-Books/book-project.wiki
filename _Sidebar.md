@@ -4,6 +4,8 @@ Contributing
 
 * [Troubleshooting](https://github.com/Project-Books/book-project/wiki/Troubleshooting)
 
+* [Connect to database in IntelliJ ultimate (optional)](https://github.com/Project-Books/book-project/wiki/Connect-to-database-inside-IntelliJ-Ultimate)
+
 Project management
 
 * [Core principles](https://github.com/Project-Books/book-project/wiki/Core-principles)
@@ -13,8 +15,6 @@ Project management
 * [FAQ](https://github.com/Project-Books/book-project/wiki/FAQ)
 
 Documentation
-
-* [Connect to database in IntelliJ ultimate](https://github.com/Project-Books/book-project/wiki/Connect-to-database-inside-IntelliJ-Ultimate)
 
 * [Tools we use](https://github.com/Project-Books/book-project/wiki/Tools)
 
