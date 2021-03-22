@@ -1,4 +1,4 @@
-Our core principles are things that we are going to stick to (and should be accountable if we every do violate). As time goes on, we may also add new principles if they are especially important to us.
+Our core principles are things that we are going to stick to (and should be accountable if we ever violate). As time goes on, we may also add new principles if they are especially important to us.
 
 ## User
 
