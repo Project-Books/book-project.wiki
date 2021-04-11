@@ -14,6 +14,8 @@ To remove the errors in IntelliJ, install the [Lombok plugin](https://plugins.je
 processing. This can be done either in the popup window that appears after installing the Lombok plugin or by checking the
 'Enable annotation processing' checkbox in Settings > Build, Execution, Deployment > Compiler > Annotation Processors.
 
+Note that in IntelliJ Ultimate 2021.1, Lombok comes pre-bundled so you don't need to install the plugin.
+
 ### Eclipse
 
 In Eclipse, you will need to run Maven install before running the project (right click anywhere in the pom.xml and select Run as > Maven install).
