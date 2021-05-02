@@ -20,8 +20,6 @@ Documentation
 
 * [Tools we use](https://github.com/Project-Books/book-project/wiki/Tools)
 
-Maintaining
+Team
 
 * [Core team](https://github.com/Project-Books/book-project/wiki/Core-team)
-
-* [Becoming a maintainer](https://github.com/Project-Books/book-project/wiki/Becoming-a-maintainer)
