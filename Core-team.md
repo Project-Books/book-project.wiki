@@ -22,7 +22,7 @@ Should you have any concerns about any of the maintainers, Karan is the person t
 
 - [Karan](https://github.com/knjk04)
 
-- Amit ([@amit1307](https://github.com/amit1307)). *Specialities: Java, micro services, Docker*
+- [Amit](https://github.com/amit1307). Specialities: Java, micro services, Docker
 
 ### Becoming a maintainer
 
@@ -33,7 +33,7 @@ You will be asked to answer a [set of questions](https://github.com/Project-Book
 [Olivia](https://github.com/ofvoler) is working on designing mockups for our redesigned app (0.2.0 branch).
 
 We also have a small UI/UX team that researches how we can create a compelling user experience for our users:
-- Olivia
+- [Olivia](https://github.com/ofvoler)
 - Elena
 - Sriram
 - Swetha
