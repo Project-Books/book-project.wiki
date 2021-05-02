@@ -32,7 +32,14 @@ You will be asked to answer a [set of questions](https://github.com/Project-Book
 
 [Olivia](https://github.com/ofvoler) is working on designing mockups for our redesigned app (0.2.0 branch).
 
-We also have a small UI/UX team that researches how we can create a compelling user experience for our users. If you're interested in joining this team, feel free to get in touch with @knjk04 on Slack.
+We also have a small UI/UX team that researches how we can create a compelling user experience for our users:
+- Olivia
+- Elena
+- Sriram
+- Swetha
+- Jihwan
+
+If you're interested in joining this team, feel free to get in touch with @knjk04 on Slack.
 
 ## Frontend team
 
