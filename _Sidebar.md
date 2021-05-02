@@ -22,12 +22,6 @@ Documentation
 
 Maintaining
 
-* [Code of conduct resolutions](https://github.com/Project-Books/book-project/wiki/Code-of-conduct-resolutions)
-
-* [Code reviews](https://github.com/Project-Books/book-project/wiki/Code-reviews)
-
 * [Core team](https://github.com/Project-Books/book-project/wiki/Core-team)
 
-- [Becoming a maintainer](https://github.com/Project-Books/book-project/wiki/Becoming-a-maintainer)
-
-- [Becoming a Triager](https://github.com/Project-Books/book-project/wiki/Becoming-a-Triager)
+* [Becoming a maintainer](https://github.com/Project-Books/book-project/wiki/Becoming-a-maintainer)
