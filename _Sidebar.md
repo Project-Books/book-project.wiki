@@ -10,6 +10,8 @@ Contributing
 
 Project management
 
+* [Core team](https://github.com/Project-Books/book-project/wiki/Core-team)
+
 * [Core principles](https://github.com/Project-Books/book-project/wiki/Core-principles)
 
 * [Roadmap](https://github.com/Project-Books/book-project/wiki/Roadmap)
@@ -19,7 +21,3 @@ Project management
 Documentation
 
 * [Tools we use](https://github.com/Project-Books/book-project/wiki/Tools)
-
-Team
-
-* [Core team](https://github.com/Project-Books/book-project/wiki/Core-team)
