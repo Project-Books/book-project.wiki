@@ -10,22 +10,11 @@ The code style tools we're using are to ensure that our code style adheres to ou
 
 We're using Checkstyle to check for any code style violations. You can run this using the command `./mvnw validate`.
 
-## PMD
-
-We have a custom PMD configuration that Codacy checks.
-
 # Code analysis
 
 The code analysis tools we're using are to help us write better code by discovering potential future bottlenecks early.
 
-- [Codecov](https://codecov.io/gh/Project-Books/book-project) for tracking test coverage.
-
 - [SonarCloud](https://sonarcloud.io/dashboard?id=com.karankumar%3Abook-project). We also recommend the [SonarLint IDE plugin](https://www.sonarlint.org/)
-
-## Additional tools
-
-While Codecov and SonarCloud are the main two we use, we also use 
-[Codacy](https://app.codacy.com/manual/knjk04/book-project/dashboard), CodeScene and Better Code Hub to identify areas for improvement.
 
 # Testing
 
