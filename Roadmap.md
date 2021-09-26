@@ -3,17 +3,17 @@ This roadmap highlights the broad overview of the project's direction, as oppose
 The roadmap is aligned with our [vision](https://github.com/Project-Books/book-project/blob/master/VISION.md).
 
 Short-term:
-- [ ] Increase test coverage to at least 90%
-- [ ] User accounts
-  - [ ] Delete account
-  - [ ] Change password
+- [WIP] Increase test coverage to at least 90%
+- [X] User accounts
+  - [X] Delete account
+  - [X] Change password
 - [ ] Deploy the project
-- [ ] Design a new UI (mockups and wireframes)
-- [ ] Add a catalogue of books to search from (in addition to a user being able to add their own)
+- [WIP] Design a new UI (mockups and wireframes)
+- [WIP] Add a catalogue of books to search from (in addition to a user being able to add their own)
   * Not using a third-party API, but a custom-built, open-source API or data source
 
 Medium-term:
-- [ ] Add a project site
+- [X] Add a project site
 - [ ] Make the app a progressive web application
 - [ ] Move to customisable statistics
   - Currently, statistics are shown to the user, but they are unable to tweak the statistics to their liking (e.g. showing over a certain time period, hide some statistics, etc.)
