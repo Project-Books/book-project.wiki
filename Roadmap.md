@@ -3,13 +3,13 @@ This roadmap highlights the broad overview of the project's direction, as oppose
 The roadmap is aligned with our [vision](https://github.com/Project-Books/book-project/blob/master/VISION.md).
 
 Short-term:
-- [WIP] Increase test coverage to at least 90%
+- [ ] Increase test coverage to at least 90%
 - [X] User accounts
   - [X] Delete account
   - [X] Change password
 - [ ] Deploy the project
-- [WIP] Design a new UI (mockups and wireframes)
-- [WIP] Add a catalogue of books to search from (in addition to a user being able to add their own)
+- [ ] Design a new UI (mockups and wireframes)
+- [ ] Add a catalogue of books to search from (in addition to a user being able to add their own)
   * Not using a third-party API, but a custom-built, open-source API or data source
 
 Medium-term:
