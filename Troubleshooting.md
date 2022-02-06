@@ -77,7 +77,7 @@ If you see the `Found orphan containers` warning, then run `docker-compose up --
 
 ![image](https://user-images.githubusercontent.com/11173328/152675157-b73ea24a-2c1f-43ba-bce4-ce1fe961d16b.png)
 
-After running `docker container ls`, check to see if port 3306 is being used. If so, run `docker container rm -f to stop and remove the container. In the above example, you would run `docker container rm -f 816`.
+After running `docker container ls`, check to see if port 3306 is being used. If so, run `docker container rm -f` to stop and remove the container. In the above example, you would run `docker container rm -f 816`.
 
 If this doesn't work, you can see some more troubleshooting tips below.
 
