@@ -1,4 +1,4 @@
-A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over Slack (the invitation link's in the [README](https://github.com/Project-Books/book-project/blob/master/README.md)) or by creating a new [Q&A GitHub discussion](https://github.com/Project-Books/book-project/discussions/categories/q-a).
+A look at common errors with running the app locally and how to fix them. If even are going through these steps you are unable to run the app, let us know over [Slack](https://teambookproject.slack.com/ssb/redirect) or by creating a new [Q&A GitHub discussion](https://github.com/Project-Books/book-project/discussions/categories/q-a).
 
 ## Cannot find log statements or the entities do not have constructors (Lombok errors)
 
