@@ -4,8 +4,6 @@ Contributing
 
 * [Troubleshooting](https://github.com/Project-Books/book-project/wiki/Troubleshooting)
 
-* [Connect to database in IntelliJ ultimate (optional)](https://github.com/Project-Books/book-project/wiki/Connect-to-database-inside-IntelliJ-Ultimate)
-
 * [Communicate with the backend with Postman (optional)](https://github.com/Project-Books/book-project/wiki/Connecting-to-the-backend-via-Postman)
 
 Project management
