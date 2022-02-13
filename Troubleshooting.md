@@ -41,6 +41,8 @@ If you see the error above, then you need to run flyway clean:
 
 ## Docker
 
+> NOTE: we are now using PostgreSQL instead of MySQL, but the fixes below may still apply
+
 ### SQL communications link failure
 
 ```
