@@ -101,12 +101,6 @@ If you're having issues with building the app, try deleting Maven's `.m2` folder
 
 ## Running the backend
 
-### Webpack error
-
-![image](https://user-images.githubusercontent.com/11173328/93012508-fdcb1380-f598-11ea-823e-f44f77a750d9.png)
-
-If you get a webpack error, then try running `mvn clean package`
-
 ### Failed to determine a suitable driver class
 
 ![image](https://user-images.githubusercontent.com/11173328/96374517-28e1ed80-116b-11eb-832f-ceb79cd98943.png)
