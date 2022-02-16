@@ -28,19 +28,6 @@ Should you have any concerns about any of the maintainers, Karan is the person t
 
 You will be asked to answer a [set of questions](https://github.com/Project-Books/book-project/blob/master/docs/maintainers/becoming-a-maintainer-template.md) (informal process).
 
-## UI/UX team
-
-[Olivia](https://github.com/ofvoler) is working on designing mockups for our redesigned app (0.2.0 branch).
-
-We also have a small UI/UX team that researches how we can create a compelling user experience for our users:
-- [Olivia](https://github.com/ofvoler)
-- Elena
-- Sriram
-- Swetha
-- Jihwan
-
-If you're interested in joining this team, feel free to get in touch with @knjk04 on Slack.
-
 ## Frontend team
 
 - [Riva](https://github.com/RivaD2)
