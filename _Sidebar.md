@@ -11,7 +11,3 @@ Project management
 * [Core principles](https://github.com/Project-Books/book-project/wiki/Core-principles)
 
 * [FAQ](https://github.com/Project-Books/book-project/wiki/FAQ)
-
-Documentation
-
-* [Tools we use](https://github.com/Project-Books/book-project/wiki/Tools)
