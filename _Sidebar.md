@@ -9,5 +9,3 @@ Contributing
 Project management
 
 * [Core principles](https://github.com/Project-Books/book-project/wiki/Core-principles)
-
-* [FAQ](https://github.com/Project-Books/book-project/wiki/FAQ)
